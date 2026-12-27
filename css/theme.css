@@ -1,0 +1,20 @@
+/* Colori della maiolica di Caltagirone: cobalto, giallo, ramina, bianco di stagno. */
+:root {
+  color-scheme: light dark;
+  --cobalto: light-dark(#163f96, #1b3f8c);
+  --azione: light-dark(#163f96, #2f62cf);
+  --link: light-dark(#163f96, #9dbbff);
+  --giallo: #f6c02c;
+  --ramina: light-dark(#1b7a4b, #5fcf95);
+  --rosso: light-dark(#b0302b, #ff958c);
+  --fondo: light-dark(#ffffff, #0d1424);
+  --velo: light-dark(#eaf0fb, #18223a);
+  --si: light-dark(#e2f4ea, #123527);
+  --no: light-dark(#fce9e7, #421c1d);
+  --oro: light-dark(#fff3cf, #3b3010);
+  --riga: light-dark(#c9d5ea, #34425f);
+  --testo: light-dark(#14213f, #e9eefb);
+  --quieto: light-dark(#4b5975, #aab7d1);
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
